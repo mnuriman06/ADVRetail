@@ -7,7 +7,3 @@ node_modules/
 *.log
 .env
 .env.local
-
-# Ignore Claude context files
-combine_files.sh
-combined_contents.txt
