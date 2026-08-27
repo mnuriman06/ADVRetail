@@ -79,7 +79,7 @@ function renderAdminDashboardContent() {
         <div class="data-card" style="margin-bottom: 24px;">
             <div class="card-header" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
                 <h2 style="display: flex; align-items: center; gap: 12px; margin: 0;">
-                    Profit & Lost
+                    Profit & Loss
                     <input type="month" id="dash-pl-month" class="form-input" style="padding: 4px 8px; width: auto; font-size: 0.9rem;">
                 </h2>
                 <button class="outline-btn" id="dash-pl-pdf-btn" title="Export as PDF" style="padding: 6px 12px;"><i class="fa-solid fa-file-pdf" style="color: #ef4444;"></i> Export PDF</button>
