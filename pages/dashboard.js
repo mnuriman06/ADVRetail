@@ -189,7 +189,7 @@ function render_dashboard() {
                     <div class="data-card">
                         <div class="card-header">
                             <h2>Stock Alerts</h2>
-                            <a href="/stock" data-link="stock" class="view-all">Manage Inventory</a>
+                            <a href="/stock" data-link="stock" class="view-all">Manage Stock</a>
                         </div>
                         <div class="table-responsive">
                             <table class="data-table">
