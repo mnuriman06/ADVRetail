@@ -116,7 +116,7 @@ function renderAdminDashboardContent() {
             </div>
             <div class="data-card">
                 <div class="card-header">
-                    <h2>Sales by Category</h2>
+                    <h2>Sales by Category (product subtotal)</h2>
                 </div>
                 <div style="padding: 16px; position: relative; height: 300px; display: flex; justify-content: center; align-items: center;">
                     <canvas id="salesByCategoryChart"></canvas>

@@ -115,14 +115,14 @@ document.body.addEventListener('click', (e) => {
 
 // Event delegation: Listens to the whole body, but only triggers if the clicked item is your button
 document.body.addEventListener('click', async (e) => {
-    if (e.target && e.target.id === 'logout-btn') {
-        e.preventDefault();
-        console.log('Button click detected via delegation!');
-        try {
-            await window.supabaseClient.auth.signOut();
-        } catch (err) {
-            console.error(err);
-        }
+    const logoutBtn = e.target.closest('#logout-btn');
+    if (!logoutBtn) return;
+    e.preventDefault();
+    console.log('Button click detected via delegation!');
+    try {
+        await window.supabaseClient.auth.signOut();
+    } catch (err) {
+        console.error(err);
     }
 });
 
