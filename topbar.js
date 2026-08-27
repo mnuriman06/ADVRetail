@@ -29,8 +29,8 @@ function renderTopbar() {
                 <div class="user-profile" data-link="profile" style="cursor: pointer;">
                     <img src="https://ui-avatars.com/api/?name=Admin+User&background=6366f1&color=fff" alt="User">
                     <div class="user-info">
-                        <span class="user-name">Admin User</span>
-                        <span class="user-role">Manager</span>
+                        <span class="user-name">Loading...</span>
+                        <span class="user-role">Loading...</span>
                     </div>
                 </div>
             </div>
